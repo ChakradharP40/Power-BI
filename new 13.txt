@@ -1,0 +1,7 @@
+Power BI Desktop
+https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-latest-update
+ Power BI Service
+https://docs.microsoft.com/en-us/power-bi/fundamentals/service-whats-new
+Power BI Service
+ Power Platform
+https://learn.microsoft.com/en-us/dynamics365/release-plans/
